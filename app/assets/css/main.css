@@ -1,8 +1,26 @@
 @import "tailwindcss";
 @import "@nuxt/ui";
 
+@theme {
+  --color-primary: #16a34a;
+  --color-primary-dark: #15803d;
+  --color-secondary: #0ea5e9;
+}
+
+:root {
+  --color-primary: #16a34a; /* green-600 */
+  --color-primary-dark: #15803d; /* green-700 */
+  --color-secondary: #0ea5e9; /* sky-500 */
+}
 
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
 
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+}

@@ -1,0 +1,9 @@
+Asset ID,Device Type,Brand,Model Number,Serial Number,Processor / Specs,RAM,HDD/SSD,Condition,Location,Remarks
+1001,Laptop,Dell,Latitude 5490,ABC12345,i5 8th Gen,8GB,256GB SSD,Working - Good,Hinjewadi,Charger Included
+1002,Desktop,HP,ProDesk 400,XYZ98765,i3 7th Gen,4GB,500GB HDD,Working - Slow,Baner,No Power Cord
+1003,Monitor,Samsung,24 inch LED,MON112233,NA,NA,NA,Screen Cracked,Store Room,Scrap
+1004,Server,Dell,PowerEdge R730,SRV554433,Xeon Gold 6130,64GB,2x 1TB SAS,Working,Server Room,Rail Kit Available
+1005,Printer,Canon,LaserJet 1020,PRN998877,NA,NA,NA,Not Working,Store Room,Paper Jam Issue
+,,,,,
+,,,,,
+INSTRUCTIONS:,Fill this sheet and email to Suchkaname94@gmail.com for a quote within 24 hours.,,,,,

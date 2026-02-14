@@ -1,0 +1,17 @@
+<svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background Circle (green-600) to ensure visibility on light tabs -->
+  <circle cx="12" cy="12" r="12" fill="#16a34a"/>
+  
+  <!-- Content Scale (0.7) and Translate to center it -->
+  <g transform="translate(3.5, 3.5) scale(0.7)">
+    <!-- Leaf Outline -->
+    <path d="M20.2 13.2C21.6 10.5 21.6 6.8 19.4 4.6C17.2 2.4 13.5 2.4 10.8 3.8C8.5 5 2 12 2 12C2 12 9 18.5 10.2 20.8C11.5 23.5 15.2 23.5 17.4 21.3C19.6 19.1 19.6 15.4 18.2 12.8" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    <!-- Center Vein / Circuit Path -->
+    <path d="M15 9L9 15" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    <!-- Circuit Nodes -->
+    <circle cx="15" cy="9" r="1.5" fill="white"/>
+    <circle cx="9" cy="15" r="1.5" fill="white"/>
+    <!-- Tech Accent -->
+    <path d="M17 5L19 3" stroke="white" stroke-width="1.5" stroke-linecap="round" stroke-opacity="0.5"/>
+  </g>
+</svg>
